@@ -1,0 +1,33 @@
+/* SALE TAG */
+.sale-tag {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    background: #ff0059;
+    padding: 6px 12px;
+    color: white;
+    font-size: 14px;
+    border-radius: 6px;
+    font-weight: bold;
+    box-shadow: 0 0 8px #ff0059;
+}
+
+/* SALE CARD POSITIONING */
+.sale-card {
+    position: relative;
+}
+
+/* OLD PRICE (хасагдсан үнэ) */
+.old-price {
+    text-decoration: line-through;
+    color: #ff3e3e;
+    font-size: 15px;
+}
+
+/* NEW PRICE (шинэ хямдарсан үнэ) */
+.new-price {
+    color: #00eaff;
+    font-size: 20px;
+    font-weight: bold;
+    text-shadow: 0 0 8px #00eaff;
+}
